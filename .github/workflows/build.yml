@@ -12,13 +12,16 @@ permissions:
 jobs:
   engine-tests:
     name: Engine tests (real FAT/exFAT/NTFS images)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Tools for test images
-        run: sudo apt-get update && sudo apt-get install -y dosfstools exfatprogs exfat-fuse ntfs-3g mtools python3-pil
+        run: |
+          sudo add-apt-repository -y universe
+          sudo apt-get update
+          sudo apt-get install -y dosfstools exfatprogs exfat-fuse ntfs-3g mtools python3-pil
       - name: Build test images
         run: sudo scripts/make-test-images.sh
       - name: Tests
