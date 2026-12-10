@@ -1,0 +1,16 @@
+[package]
+name = "trace-fs"
+description = "Deleted file recovery from FAT12/16/32, exFAT and NTFS"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+trace-core.workspace = true
+trace-disk.workspace = true
+serde.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

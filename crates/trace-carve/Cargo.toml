@@ -1,0 +1,16 @@
+[package]
+name = "trace-carve"
+description = "Signature carving: finds files by structure when file system records are gone"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+trace-core.workspace = true
+trace-disk.workspace = true
+serde.workspace = true
+crc32fast.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+rusqlite.workspace = true

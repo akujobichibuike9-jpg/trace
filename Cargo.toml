@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+exclude = ["app/src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+rust-version = "1.80"
+
+[workspace.dependencies]
+trace-core = { path = "crates/trace-core" }
+trace-disk = { path = "crates/trace-disk" }
+trace-fs = { path = "crates/trace-fs" }
+trace-carve = { path = "crates/trace-carve" }
+trace-sqlite = { path = "crates/trace-sqlite" }
+trace-mobile = { path = "crates/trace-mobile" }
+trace-health = { path = "crates/trace-health" }
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+md-5 = "0.10"
+hex = "0.4"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
+clap = { version = "4", features = ["derive", "env"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+crc32fast = "1"
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

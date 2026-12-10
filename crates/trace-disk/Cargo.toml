@@ -1,0 +1,16 @@
+[package]
+name = "trace-disk"
+description = "Drives, disk images, raw device access, hashed imaging, MBR/GPT"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+trace-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+crc32fast.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

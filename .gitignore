@@ -1,0 +1,11 @@
+/target
+**/node_modules
+/app/dist
+/app/src-tauri/target
+/app/src-tauri/binaries/*
+!/app/src-tauri/binaries/README.md
+*.img
+/testdata/out
+/app/src-tauri/gen
+*.tsbuildinfo
+/testdata

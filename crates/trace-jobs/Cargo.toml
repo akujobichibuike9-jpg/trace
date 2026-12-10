@@ -1,0 +1,20 @@
+[package]
+name = "trace-jobs"
+description = "High-level jobs shared by the CLI and the desktop app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+trace-core.workspace = true
+trace-disk.workspace = true
+trace-fs.workspace = true
+trace-carve.workspace = true
+trace-sqlite.workspace = true
+trace-mobile.workspace = true
+trace-health.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+tempfile.workspace = true
